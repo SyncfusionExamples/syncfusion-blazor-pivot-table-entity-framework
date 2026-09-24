@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository demonstrates a production-ready pattern for binding a Microsoft SQL Server database to the Syncfusion Blazor Pivot Table using the URL Adaptor. The sample reads and manages order records stored in a SQL Server table through an ASP.NET Core application and Entity Framework Core.
+This repository demonstrates a production-ready pattern for binding a Microsoft SQL Server database to the Syncfusion [Blazor Pivot Table](https://www.syncfusion.com/blazor-components/blazor-pivot-table) using the URL Adaptor. The sample reads and manages order records stored in a SQL Server table through an ASP.NET Core application and Entity Framework Core.
 
 The implementation follows a clean data flow where the Pivot Table interacts with a web API endpoint, and the API uses Entity Framework Core to communicate with SQL Server. This approach keeps the UI focused on analysis while the server handles data access and persistence.
 
@@ -564,4 +564,13 @@ If CSS or scripts fail to load, check the browser developer tools for 404 errors
 
 ## Full Documentation
 
-For step-by-step guidance on integrating SQL Server with the Syncfusion Blazor Pivot Table, including URL Adaptor configuration, CRUD operations, and database connectivity, see the official Syncfusion Blazor Pivot Table documentation.
+For step-by-step guidance on integrating SQL Server with the Syncfusion Blazor Pivot Table, including URL Adaptor configuration, CRUD operations, and database connectivity, see the official Syncfusion Blazor Pivot Table documentation: https://help.syncfusion.com/grid-sdk/blazor/pivot-table/connecting-to-orm/entityframework
+
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
